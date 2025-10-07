@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduLearn - Your Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>🎓 EduLearn</h1>
+            <p>Master new skills with our comprehensive courses</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Home Page (Course List) -->
+            <div id="homePage">
+                <h2 style="color: #333; font-size: 2em; margin-bottom: 10px;">Available Courses</h2>
+                <p style="color: #666; margin-bottom: 20px;">Choose a course to start your learning journey</p>
+                
+                <div class="course-grid" id="courseGrid">
+                    <!-- Courses will be dynamically inserted here -->
+                </div>
+            </div>
+
+            <!-- Course Detail Page -->
+            <div id="courseDetailPage" class="hidden">
+                <!-- Course detail will be dynamically inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
